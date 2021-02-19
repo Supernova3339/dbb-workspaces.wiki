@@ -9,4 +9,5 @@ We are not the official Discord Bot Builder team. You can find their website onl
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)](#Important)
 ## Menu
-Coming soon
+
+[Contribute](https://github.com/Supernova3339/dbb-workspaces/wiki/Contribute)
